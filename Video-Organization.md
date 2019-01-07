@@ -1,0 +1,1 @@
+The video organization feature uses a convolutional neural network to classify the frames in a video, and then places the files in the correct folders.
